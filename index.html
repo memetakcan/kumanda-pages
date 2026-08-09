@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumanda</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c5c5c;
+    --rule: #e0e0e0; --accent: #0b5fff; --card: #f6f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c; --fg: #e9eaec; --muted: #a2a6ad;
+      --rule: #2c3037; --accent: #6fa0ff; --card: #1e2127;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 3rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 34rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; margin: 0 0 .4rem; }
+  p.lede { color: var(--muted); margin: 0 0 2rem; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin: .6rem 0; }
+  a.tile {
+    display: block; padding: .95rem 1.15rem;
+    background: var(--card); border: 1px solid var(--rule); border-radius: 10px;
+    color: var(--accent); text-decoration: none; font-weight: 500;
+  }
+  a.tile span { display: block; color: var(--muted); font-weight: 400; font-size: .9rem; margin-top: .15rem; }
+  footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kumanda</h1>
+  <p class="lede">Android TV ve Google TV için native iPhone kumanda uygulaması.<br>
+  Native iPhone remote for Android TV and Google TV.</p>
+
+  <ul>
+    <li><a class="tile" href="support.html">Destek / Support
+      <span>Kurulum, sorun giderme ve iletişim</span></a></li>
+    <li><a class="tile" href="privacy.html">Gizlilik Politikası / Privacy Policy
+      <span>Hangi verilerin işlendiği — özetle: hiçbiri</span></a></li>
+  </ul>
+
+  <footer>
+    <p><a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+    <p>Bağımsız bir uygulamadır; herhangi bir televizyon üreticisi veya içerik hizmetiyle bağlantılı
+    değildir. An independent app, not affiliated with any television manufacturer or content service.</p>
+  </footer>
+</main>
+</body>
+</html>

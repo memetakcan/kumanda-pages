@@ -1,0 +1,215 @@
+<!doctype html>
+<!--
+  Yayıncı adı ve "3 iş günü" yanıt süresi taahhüdü kullanıcı tarafından
+  doğrulanmıştır. App Review destek adresinin çalıştığını kontrol edebildiği için
+  bu süre gerçekten tutulmalıdır.
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumanda – Destek</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5c5c5c;
+    --rule: #e0e0e0;
+    --accent: #0b5fff;
+    --card: #f6f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --fg: #e9eaec;
+      --muted: #a2a6ad;
+      --rule: #2c3037;
+      --accent: #6fa0ff;
+      --card: #1e2127;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .35rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .6rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+  .lede { color: var(--muted); margin: 0 0 1.5rem; }
+  a { color: var(--accent); }
+  ul, ol { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin: 1.25rem 0;
+  }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  .contact { font-size: 1.05rem; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+  .lang-nav { font-size: .9rem; color: var(--muted); margin-bottom: 2rem; }
+  code { background: var(--card); border: 1px solid var(--rule); border-radius: 4px; padding: .1rem .3rem; font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Kumanda – Destek</h1>
+<p class="lede">Sürüm 0.1.0 · Son güncelleme: 9 Ağustos 2026</p>
+<p class="lang-nav"><a href="#english">English version below ↓</a> · <a href="privacy.html">Gizlilik / Privacy</a></p>
+
+<div class="card contact">
+<p><strong>E-posta:</strong> <a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+<p>Mesajları genellikle <strong>3 iş günü</strong> içinde yanıtlıyoruz. Destek dili Türkçe ve
+İngilizcedir.</p>
+</div>
+
+<h2>Gereksinimler</h2>
+<ul>
+  <li>iPhone, iOS 17 veya üzeri</li>
+  <li>Uyumlu Android TV / Google TV çalıştıran televizyon</li>
+  <li>iPhone ve televizyonun <strong>aynı Wi-Fi ağında</strong> olması</li>
+</ul>
+<p>Desteklenen tuşlar ve özellikler televizyon modeline, bölgeye, yüklü uygulamalara ve firmware
+sürümüne göre değişebilir.</p>
+
+<h2>Kurulum</h2>
+<ol>
+  <li>iPhone'unuzu televizyonla aynı Wi-Fi ağına bağlayın.</li>
+  <li>Uygulamayı açın ve Yerel Ağ iznini verin.</li>
+  <li>Listeden televizyonunuzu seçin.</li>
+  <li>Televizyon ekranında çıkan 6 karakterlik kodu uygulamaya girin.</li>
+  <li>Eşleme tamamlandığında kumanda ekranı açılır.</li>
+</ol>
+
+<h2>Sık karşılaşılan sorunlar</h2>
+
+<h3>Televizyon listede görünmüyor</h3>
+<ul>
+  <li>iPhone ve TV'nin aynı Wi-Fi ağında olduğundan emin olun. Misafir (guest) ağı ve 2.4/5 GHz
+      ayrı isimli ağlar çoğu zaman birbirini görmez.</li>
+  <li>Modemdeki "AP isolation" / "client isolation" ayarı cihazların birbirini bulmasını engeller;
+      açıksa kapatın.</li>
+  <li>iPhone'da VPN açıksa kapatın.</li>
+  <li>Bazı ev ağları otomatik keşif (Bonjour) trafiğini engeller. Bu durumda uygulamadaki
+      <strong>manuel adres</strong> seçeneğiyle televizyonun IP adresini elle girebilirsiniz.
+      IP adresini TV'de Ayarlar → Ağ bölümünde bulabilirsiniz.</li>
+  <li>Televizyonun açık olduğundan emin olun; tamamen kapalı TV'ler ağda görünmez.</li>
+</ul>
+
+<h3>Eşleme kodu kabul edilmiyor</h3>
+<ul>
+  <li>Kodun süresi dolmuş olabilir; TV'de yeni kod isteyip tekrar deneyin.</li>
+  <li>Televizyonu daha önce eşlediyseniz TV ayarlarından eski kaydı kaldırıp yeniden eşleyin.</li>
+</ul>
+
+<h3>Güç tuşu televizyonu açmıyor</h3>
+<p>Bazı televizyonlar derin uyku modunda uzaktan kumanda servisini tamamen kapatır. Bu durumda TV
+ağdan uyandırılamaz. Televizyon ayarlarında "Uzaktan başlatma", "Ağdan uyandırma" veya benzeri bir
+hızlı başlatma seçeneği varsa açmayı deneyin.</p>
+
+<h3>HDMI / giriş tuşları çalışmıyor</h3>
+<p>Giriş değiştirme komutları her firmware sürümünde desteklenmez. Televizyonunuz bu komutu kabul
+etmiyorsa giriş değişimini TV'nin kendi menüsünden yapmanız gerekir.</p>
+
+<h3>Mikrofon çalışmıyor</h3>
+<ul>
+  <li>Uygulamaya mikrofon izni verildiğinden emin olun: iPhone Ayarlar → Kumanda → Mikrofon.</li>
+  <li>Ses aktarımı her televizyon modelinde desteklenmez. Televizyonunuz desteklemiyorsa uygulama
+      bunu bildirir ve diğer tuşlar normal çalışmaya devam eder.</li>
+  <li>Fiziksel TV kumandanızın mikrofon tuşu iPhone'unuzu uyandırmaz; ses özelliği yalnızca
+      uygulamadan başlatılır.</li>
+</ul>
+
+<h3>Bağlantı sık kopuyor</h3>
+<p>iPhone'un Wi-Fi sinyal gücünü kontrol edin ve TV'ye ayrılan IP adresinin modem tarafından sık sık
+değiştirilmediğinden emin olun. Modemde televizyona sabit (statik) IP tanımlamak bağlantıyı
+belirgin şekilde kararlı hale getirir.</p>
+
+<h2>Hata bildirirken</h2>
+<p>Sorunu daha hızlı çözebilmemiz için e-postanıza şunları ekleyin:</p>
+<ul>
+  <li>iPhone modeli ve iOS sürümü</li>
+  <li>Televizyon markası, kesin model kodu (ör. <code>KD-55X…</code> / <code>XR-65…</code>) ve
+      yazılım sürümü</li>
+  <li>Kumanda uygulamasının sürümü</li>
+  <li>Ne yaptığınız, ne olmasını beklediğiniz ve bunun yerine ne olduğu</li>
+  <li>Varsa ekran görüntüsü</li>
+</ul>
+<p>Lütfen Wi-Fi şifresi gibi hassas bilgileri paylaşmayın; bunlara ihtiyacımız yok.</p>
+
+<h2>Gizlilik</h2>
+<p>Kumanda hiçbir kişisel veri toplamaz. Ayrıntılar için
+<a href="privacy.html">gizlilik politikasına</a> bakın.</p>
+
+<h2 id="english">English</h2>
+
+<div class="card contact">
+<p><strong>Email:</strong> <a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+<p>We usually reply within <strong>3 business days</strong>. Support is available in Turkish and
+English.</p>
+</div>
+
+<h3>Requirements</h3>
+<p>iPhone running iOS 17 or later, a compatible Android TV / Google TV television, and both devices
+on the <strong>same Wi-Fi network</strong>. Available keys and features vary by TV model, region,
+installed apps and firmware version.</p>
+
+<h3>Getting started</h3>
+<p>Connect your iPhone to the same Wi-Fi as the TV, open the app and grant the Local Network
+permission, select your television from the list, then enter the six-character code shown on the TV
+screen.</p>
+
+<h3>TV not found</h3>
+<p>Confirm both devices are on the same network — guest networks and separately named 2.4/5 GHz
+networks usually cannot see each other. Turn off "AP isolation" / "client isolation" on your router
+and disable any VPN on the iPhone. Some home networks block Bonjour discovery; in that case use the
+<strong>manual address</strong> option in the app and enter the TV's IP address, which you can find
+under Settings → Network on the television.</p>
+
+<h3>Pairing code rejected</h3>
+<p>The code may have expired — request a new one on the TV and try again. If you paired this TV
+before, remove the old entry in the TV's settings and pair again.</p>
+
+<h3>Power button does not turn the TV on</h3>
+<p>Some televisions shut down the remote service entirely in deep sleep and cannot be woken over the
+network. If your TV offers a "remote start" or "wake on network" quick-start option, enabling it may
+help.</p>
+
+<h3>HDMI / input keys do nothing</h3>
+<p>Input-switching commands are not supported on every firmware version. If your TV rejects them,
+switch inputs from the television's own menu.</p>
+
+<h3>Microphone not working</h3>
+<p>Check that microphone access is granted under iPhone Settings → Kumanda → Microphone. Voice
+streaming is not supported on every television model; where it is unavailable the app tells you and
+all other keys keep working. The microphone button on your physical TV remote does not wake your
+iPhone — voice is always started from within the app.</p>
+
+<h3>Reporting a problem</h3>
+<p>Please include your iPhone model and iOS version, the TV brand, exact model code and software
+version, the app version, and what you expected versus what happened. Do not send sensitive
+information such as Wi-Fi passwords.</p>
+
+<h3>Privacy</h3>
+<p>Kumanda collects no personal data. See the <a href="privacy.html">privacy policy</a> for details.</p>
+
+<footer>
+<p>Kumanda is an independent app and is not affiliated with, endorsed by or sponsored by any
+television manufacturer or content service. All names mentioned are trademarks of their respective
+owners.</p>
+<p><a href="privacy.html">Gizlilik / Privacy</a> · <a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>

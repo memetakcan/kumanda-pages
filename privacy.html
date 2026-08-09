@@ -1,0 +1,223 @@
+<!doctype html>
+<!--
+  Veri sorumlusu adı "Zeki Mehmet Akcan" kullanıcı tarafından doğrulanmıştır ve
+  bireysel Apple Developer hesabında App Store'da görünecek satıcı adıyla aynı
+  olmalıdır. Apple hesabındaki yasal ad ileride değişirse bu dosya, support.html
+  ve index.html birlikte güncellenmelidir.
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumanda – Gizlilik Politikası</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5c5c5c;
+    --rule: #e0e0e0;
+    --accent: #0b5fff;
+    --card: #f6f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --fg: #e9eaec;
+      --muted: #a2a6ad;
+      --rule: #2c3037;
+      --accent: #6fa0ff;
+      --card: #1e2127;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .35rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .6rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+  p, li { color: var(--fg); }
+  .lede { color: var(--muted); margin: 0 0 1.5rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .3rem 0; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin: 1.25rem 0;
+  }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .94rem; }
+  th, td { text-align: left; padding: .55rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 600; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+  .lang-nav { font-size: .9rem; color: var(--muted); margin-bottom: 2rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Kumanda – Gizlilik Politikası</h1>
+<p class="lede">Son güncelleme: 9 Ağustos 2026 · Sürüm 0.1.0</p>
+<p class="lang-nav"><a href="#english">English version below ↓</a> · <a href="support.html">Destek / Support</a></p>
+
+<div class="card">
+<p><strong>Özet:</strong> Kumanda sizden hiçbir kişisel veri toplamaz. Hesap yoktur, reklam yoktur,
+analytics yoktur, takip (tracking) yoktur ve uygulamanın bize ait bir sunucusu yoktur. Uygulama
+yalnızca iPhone'unuz ile aynı yerel ağdaki televizyonunuz arasında doğrudan iletişim kurar.</p>
+</div>
+
+<h2>1. Veri sorumlusu</h2>
+<p>Bu uygulama bireysel bir geliştirici tarafından yayımlanmaktadır.</p>
+<ul>
+  <li><strong>Veri sorumlusu:</strong> Zeki Mehmet Akcan</li>
+  <li><strong>İletişim:</strong> <a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></li>
+</ul>
+
+<h2>2. Topladığımız veriler</h2>
+<p><strong>Hiçbiri.</strong> Kumanda, kullanıcı verisini kendi sunucularına aktarmaz; çünkü uygulamanın
+bir sunucusu yoktur. Uygulamanın işlediği tüm veriler iPhone'unuzun içinde kalır veya doğrudan
+sizin seçtiğiniz televizyona gider.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Veri</th><th>Nerede işlenir</th><th>Ne kadar saklanır</th><th>Bize gönderilir mi?</th></tr>
+</thead>
+<tbody>
+<tr><td>Yerel ağdaki TV adı ve adresi</td><td>iPhone belleğinde, geçici</td><td>Yalnızca uygulama açıkken</td><td>Hayır</td></tr>
+<tr><td>Uygulamaya özel RSA özel anahtarı ve istemci sertifikası</td><td>iOS Keychain</td><td>Eşleme silinene kadar</td><td>Hayır</td></tr>
+<tr><td>Eşlenen TV'nin sertifika izi</td><td>iOS Keychain</td><td>TV unutulana kadar</td><td>Hayır</td></tr>
+<tr><td>Eşlenen cihaz kimlik listesi</td><td>iPhone, UserDefaults</td><td>TV unutulana veya uygulama silinene kadar</td><td>Hayır</td></tr>
+<tr><td>Bastığınız kumanda tuşları</td><td>iPhone → TV, yerel şifreli bağlantı</td><td>Saklanmaz</td><td>Hayır</td></tr>
+<tr><td>Mikrofon sesi</td><td>iPhone → seçtiğiniz TV, yerel şifreli bağlantı</td><td>Kumanda kaydetmez</td><td>Hayır</td></tr>
+<tr><td>Sesli komut metni</td><td>Cihaz içi iOS Speech</td><td>Ekranda geçici</td><td>Hayır</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Uygulamada <strong>takip (tracking) yoktur</strong>, reklam kimliği kullanılmaz, üçüncü taraf
+analytics veya crash reporting SDK'sı yoktur ve Kumanda hesabı bulunmaz.</p>
+
+<h2>3. İzinler ve neden istendikleri</h2>
+<h3>Yerel Ağ</h3>
+<p>Televizyonunuzu aynı Wi-Fi ağında bulabilmek ve ona bağlanabilmek için gereklidir. Yerel ağ
+erişimi yalnızca TV keşfi ve TV bağlantısı için kullanılır; ağınız taranıp dışarı raporlanmaz.</p>
+
+<h3>Mikrofon</h3>
+<p>Yalnızca siz uygulamada mikrofon düğmesine bastığınızda kullanılır. Ses, arka planda veya siz
+başlatmadan kaydedilmez. Kayıt sürerken ekranda görünür bir durum göstergesi bulunur.</p>
+
+<h3>Konuşma Tanıma</h3>
+<p>Temel Türkçe komutları anlamak için iOS'un <strong>cihaz içi</strong> konuşma tanıma özelliği
+kullanılır. Ortaya çıkan metin ekranda geçicidir ve hiçbir sunucuya gönderilmez.</p>
+
+<h2>4. Televizyonunuza giden veriler</h2>
+<div class="card">
+<p>Sesli arama özelliğini kullandığınızda, mikrofon sesiniz <strong>doğrudan seçtiğiniz
+televizyona</strong> iletilir. Televizyonunuz ve üzerindeki uygulamalar (örneğin arama yapan
+yayın uygulamaları) bu ses için <strong>ayrı ve bağımsız veri sorumlularıdır</strong>. Bu veriyi
+nasıl işledikleri televizyon üreticinizin ve ilgili uygulamanın kendi gizlilik politikasına tabidir.
+Kumanda bu işlemenin tarafı değildir ve söz konusu ses üzerinde kontrolü yoktur.</p>
+</div>
+
+<h2>5. Verilerin saklanması ve silinmesi</h2>
+<p>Eşleme bilgileri iPhone'unuzda saklanır. Özel anahtar, iOS Keychain'de yalnızca bu cihaza özel
+(<code>ThisDeviceOnly</code>) sınıfında tutulur; yedeklere veya başka cihazlara taşınmaz.</p>
+<p>Bir TV'yi uygulama içinden unuttuğunuzda ilgili anahtar, sertifika ve iz kayıtları silinir.
+Uygulamayı iPhone'unuzdan sildiğinizde bu kayıtlar da geçersiz kalır. iOS'un çalışma biçimi gereği
+Keychain kayıtları, uygulamanın silinmesi ile yeniden kurulmasının ilk açılışı arasında cihazda
+kalabilir; uygulama yeniden kurulduğunda ilk açılışta bu kayıtları temizler.</p>
+
+<h2>6. Çocukların gizliliği</h2>
+<p>Kumanda çocuklara yönelik bir uygulama değildir ve hiç kimseden, çocuklar dahil, kişisel veri
+toplamaz.</p>
+
+<h2>7. Haklarınız</h2>
+<p>KVKK ve GDPR kapsamında verilerinize erişme, düzeltme ve silinmesini isteme haklarınız vardır.
+Uygulama sizden veri toplamadığı ve bize ait bir kayıt bulunmadığı için silinecek bir sunucu kaydı
+oluşmaz; cihazınızdaki tüm veriyi TV'yi unutarak veya uygulamayı silerek kendiniz kaldırabilirsiniz.
+Yine de her türlü soru ve talebiniz için bize yazabilirsiniz:
+<a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+
+<h2>8. Bu politikadaki değişiklikler</h2>
+<p>Uygulamaya veri toplayan herhangi bir özellik eklenirse bu politika güncellenir ve yukarıdaki
+"son güncelleme" tarihi değiştirilir. Önemli değişiklikler uygulama sürüm notlarında belirtilir.</p>
+
+<h2>9. Marka bildirimi</h2>
+<p>Kumanda bağımsız bir uygulamadır; herhangi bir televizyon üreticisi veya içerik hizmetiyle
+bağlantılı, onlar tarafından desteklenen ya da onaylanan bir ürün değildir. Anılan tüm adlar ilgili
+sahiplerinin markalarıdır.</p>
+
+<h2 id="english">English</h2>
+<p class="lede">Last updated: 9 August 2026 · Version 0.1.0</p>
+
+<div class="card">
+<p><strong>Summary:</strong> Kumanda collects no personal data. There are no accounts, no ads, no
+analytics and no tracking, and the app has no server of ours. It communicates only between your
+iPhone and your television on the same local network.</p>
+</div>
+
+<h3>Data controller</h3>
+<p>Zeki Mehmet Akcan · <a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+
+<h3>Data we collect</h3>
+<p><strong>None.</strong> The app has no backend, so no user data is transmitted to us. Everything the
+app handles either stays on your iPhone or goes directly to the television you selected: discovered
+TV names and addresses (in memory, while the app is open), an app-specific RSA private key and client
+certificate (iOS Keychain, <code>ThisDeviceOnly</code>), the paired TV's certificate fingerprint
+(Keychain), the list of paired device identifiers (UserDefaults), remote key presses and microphone
+audio (sent over a local encrypted connection to your TV, not stored by us), and voice command text
+(recognised on-device, shown transiently on screen).</p>
+<p>There is no tracking, no advertising identifier, no third-party analytics or crash-reporting SDK,
+and no Kumanda account.</p>
+
+<h3>Permissions</h3>
+<p><strong>Local Network</strong> is required to discover and connect to your TV on the same Wi-Fi.
+<strong>Microphone</strong> is used only while you actively hold or start the microphone control in
+the app; audio is never captured in the background. <strong>Speech Recognition</strong> runs
+on-device to interpret basic commands; the resulting text is never sent to any server.</p>
+
+<h3>Data sent to your television</h3>
+<p>When you use voice search, your microphone audio is streamed directly to the television you
+selected. Your TV and the apps running on it are <strong>separate and independent data
+controllers</strong> for that audio, governed by their own privacy policies. Kumanda is not a party
+to that processing and has no control over it.</p>
+
+<h3>Retention and deletion</h3>
+<p>Pairing material is stored on your iPhone only. Forgetting a TV in the app deletes its key,
+certificate and fingerprint. Deleting the app invalidates them. Because of how iOS works, Keychain
+items may persist between deleting the app and first launching it again; the app clears them on that
+first launch.</p>
+
+<h3>Children's privacy</h3>
+<p>Kumanda is not directed at children and collects no personal data from anyone.</p>
+
+<h3>Your rights</h3>
+<p>Under GDPR and Turkey's KVKK you have rights of access, rectification and erasure. Since we hold no
+records about you, there is nothing on our side to erase; you can remove all on-device data yourself
+by forgetting the TV or deleting the app. You may contact us with any question at
+<a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a>.</p>
+
+<h3>Trademarks</h3>
+<p>Kumanda is an independent app and is not affiliated with, endorsed by or sponsored by any
+television manufacturer or content service. All names mentioned are trademarks of their respective
+owners.</p>
+
+<footer>
+<p>Kumanda · <a href="support.html">Destek / Support</a> · <a href="mailto:zekimehmetakcan@gmail.com">zekimehmetakcan@gmail.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>
